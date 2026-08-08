@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f2f6fb; color: #111; }
+header { background: #1976d2; color: white; padding: 24px 16px; text-align: center; }
+main { padding: 20px; max-width: 640px; margin: 0 auto; }
+button { background: #1976d2; color: white; border: none; padding: 14px 18px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.card { background: white; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); padding: 18px; margin-bottom: 20px; }
+.hint { margin-top: 16px; color: #444; line-height: 1.6; }

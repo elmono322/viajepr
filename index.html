@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1976d2" />
+  <title>Viajes PWA</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Viajes PWA</h1>
+    <p>Abre esta URL en tu celular y usa el botón Instalar para agregarla localmente.</p>
+  </header>
+  <main>
+    <div class="card">
+      <h2>Instalar app</h2>
+      <p>Pulsa el botón cuando aparezca. Después, la aplicación se agregará a tu dispositivo y podrá ejecutarse localmente sin depender de la nube.</p>
+      <button id="installBtn" disabled>Esperando instalación...</button>
+      <p class="hint">Si no ves el botón, usa el menú del navegador y selecciona "Añadir a la pantalla de inicio".</p>
+    </div>
+    <div class="card">
+      <h2>Cómo funciona</h2>
+      <p>Esta página está preparada como una PWA. Una vez instalada, el contenido se servirá desde el teléfono.</p>
+      <ul>
+        <li>Accede por URL desde tu móvil.</li>
+        <li>Pulsa Instalar.</li>
+        <li>La app quedará disponible en tu pantalla de inicio.</li>
+      </ul>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
